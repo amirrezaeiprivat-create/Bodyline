@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Våra Varumärken | Bodyline Norrköping – 30+ Premiumvarumärken</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Vi erbjuder över 30 handplockade premiumvarumärken i vår butik i Norrköping. Se våra utvalda märken som PrimaDonna, Marie Jo, Chantelle och Calvin Klein.">
+  <meta name="keywords" content="varumärken underkläder, PrimaDonna Norrköping, Marie Jo Norrköping, Chantelle Norrköping, Calvin Klein underkläder, Swegmark, Anita, Rosa Faia, Aubade, Björn Borg, Fantasie, Bodyline Norrköping">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.bodyline.nu/varumarken">
+  <meta property="og:title" content="Våra Varumärken | Bodyline Norrköping">
+  <meta property="og:description" content="Upptäck ett noggrant urval av världens ledande underklädesmärken på Drottninggatan 41. Expertis och kvalitet i varje söm.">
+  
+  <!-- Style Import -->
+  <link rel="stylesheet" href="/css/style.css">
+  
+  <style>
+    /* Brands directory specific styling */
+    .brands-intro-text {
+      max-width: 800px;
+      margin: 0 auto 5rem;
+      text-align: center;
+    }
+    .brands-detail-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 3rem;
+    }
+    .brand-detail-card {
+      background-color: var(--color-bg-secondary);
+      border: 1px solid var(--color-border);
+      padding: 3rem;
+      border-radius: var(--border-radius-sm);
+      transition: var(--transition-smooth);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .brand-detail-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--color-accent);
+      box-shadow: var(--shadow-premium);
+    }
+    .brand-detail-header {
+      border-bottom: 1px solid var(--color-border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .brand-detail-name {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      color: var(--color-text-primary);
+    }
+    .brand-detail-origin {
+      font-size: 1.6rem;
+      line-height: 1;
+      vertical-align: middle;
+      cursor: help;
+    }
+    .brand-detail-desc {
+      font-size: 0.95rem;
+      line-height: 1.7;
+      color: var(--color-text-muted);
+      margin-bottom: 1.5rem;
+    }
+    .brand-detail-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .brand-detail-tag {
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      background-color: var(--color-bg-primary);
+      color: var(--color-text-muted);
+      padding: 0.2rem 0.6rem;
+      border: 1px solid var(--color-border);
+      border-radius: var(--border-radius-sm);
+    }
+    .brand-alphabetical-index {
+      margin-top: 8rem;
+      border-top: 1px solid var(--color-border);
+      padding-top: 5rem;
+    }
+    .alphabet-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 3rem 2rem;
+    }
+    .alphabet-section h3 {
+      font-size: 2.5rem;
+      font-weight: 300;
+      color: var(--color-accent);
+      margin-bottom: 1rem;
+      border-bottom: 1px solid rgba(197, 168, 128, 0.2);
+      padding-bottom: 0.5rem;
+    }
+    .alphabet-list li {
+      margin-bottom: 0.6rem;
+      font-size: 0.95rem;
+      color: var(--color-text-muted);
+    }
+    .alphabet-list li strong {
+      color: var(--color-text-primary);
+      font-weight: 500;
+    }
+    @media (max-width: 900px) {
+      .brands-detail-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+      .alphabet-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 600px) {
+      .alphabet-grid {
+        grid-template-columns: 1fr;
+      }
+      .brand-detail-card {
+        padding: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="header" id="mainHeader">
+    <div class="container header-container">
+      <a href="/" class="logo-wrapper" id="logoLink">
+        <span class="logo-brand">Bodyline</span>
+        <span class="logo-location">Norrköping</span>
+      </a>
+      
+      <!-- Desktop Navigation Links -->
+      <nav class="nav-desktop" aria-label="Huvudmeny">
+        <a href="/" class="nav-link">Hem</a>
+        <a href="/om-bodyline" class="nav-link">Om Oss</a>
+        <a href="/butiken" class="nav-link">Butiken</a>
+        <a href="/sortiment" class="nav-link">Sortiment</a>
+        <a href="/varumarken" class="nav-link">Varumärken</a>
+        <a href="/bh-utprovning" class="nav-link">BH-Utprovning</a>
+        <a href="/kontakt" class="nav-link">Kontakt</a>
+      </nav>
+      
+      <!-- Hamburger Menu Trigger -->
+      <button class="burger-menu" aria-label="Meny" aria-expanded="false" id="burgerToggle">
+        <span class="burger-bar"></span>
+        <span class="burger-bar"></span>
+        <span class="burger-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay -->
+  <nav class="nav-mobile" aria-label="Mobilmeny" id="mobileMenu">
+    <a href="/" class="nav-link">Hem</a>
+    <a href="/om-bodyline" class="nav-link">Om Oss</a>
+    <a href="/butiken" class="nav-link">Butiken</a>
+    <a href="/sortiment" class="nav-link">Sortiment</a>
+    <a href="/varumarken" class="nav-link">Varumärken</a>
+    <a href="/bh-utprovning" class="nav-link">BH-Utprovning</a>
+    <a href="/kontakt" class="nav-link">Kontakt</a>
+    
+    <div class="nav-mobile-footer">
+      <p>Drottninggatan 41, Norrköping</p>
+      <p>Ring oss: <a href="tel:0735904448">073-590 44 48</a></p>
+      <div class="nav-mobile-socials">
+        <a href="https://www.instagram.com/bodylinenkpg/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+        <a href="https://www.facebook.com/Bodylinenkpg/" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Banner Header -->
+  <section class="hero" style="min-height: 50vh; padding-top: var(--header-height);" id="brandsHero">
+    <div class="container">
+      <div style="max-width: 800px; margin: 0 auto; text-align: center;" class="reveal">
+        <span class="uppercase-track">Noggrant utvalt</span>
+        <h1 style="margin-bottom: 1.5rem;">30+ handplockade varumärken</h1>
+        <p class="text-lead">I vårt digitala showroom visar vi ett urval av de främsta märkena. Vi har valt dem för deras oslagbara passform, kompromisslösa kvalitet och tidlösa elegans.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brands Detail Showcase -->
+  <section class="section-padding" style="background-color: var(--color-bg-primary);" id="brandsShowcase">
+    <div class="container">
+      
+      <div class="brands-detail-grid">
+        
+        <!-- Brand 1: PrimaDonna -->
+        <div class="brand-detail-card reveal">
+          <div>
+            <div class="brand-detail-header">
+              <h2 class="brand-detail-name">PrimaDonna</h2>
+              <span class="brand-detail-origin" title="Belgien" aria-label="Belgien">🇧🇪</span>
+            </div>
+            <p class="brand-detail-desc">Världsledande expertis inom lyxiga underkläder för större kupstorlekar. PrimaDonna kombinerar oslagbart stöd och formning med vackra spetsar och färger upp till M-kupa. Skapad för att hylla kurvor.</p>
+          </div>
+          <div class="brand-detail-tags">
+            <span class="brand-detail-tag">D-M Kupa</span>
+            <span class="brand-detail-tag">Lyxig Design</span>
+            <span class="brand-detail-tag">Högsta Stöd</span>
+          </div>
+        </div>
+
+        <!-- Brand 2: Marie Jo -->
+        <div class="brand-detail-card reveal reveal-delay-1">
+          <div>
+            <div class="brand-detail-header">
+              <h2 class="brand-detail-name">Marie Jo</h2>
+              <span class="brand-detail-origin" title="Belgien" aria-label="Belgien">🇧🇪</span>
+            </div>
+            <p class="brand-detail-desc">Belgisk design fylld med lekfull finess och oslagbar vardagskomfort. Marie Jo är känd för sina stilrena detaljer, innovativa skärningar och förmåga att skapa den perfekta rundningen för varje byst.</p>
+          </div>
+          <div class="brand-detail-tags">
+            <span class="brand-detail-tag">A-F Kupa</span>
+            <span class="brand-detail-tag">Stilren Elegans</span>
+            <span class="brand-detail-tag">Vardagslyx</span>
+          </div>
+        </div>
+
+        <!-- Brand 3: Chantelle -->
+        <div class="brand-detail-card reveal">
+          <div>
+            <div class="brand-detail-header">
+              <h2 class="brand-detail-name">Chantelle</h2>
+              <span class="brand-detail-origin" title="Frankrike" aria-label="Frankrike">🇫🇷</span>
+            </div>
+            <p class="brand-detail-desc">Parisisk elegans och couture sedan 1876. Chantelle är en global ikon som revolutionerat underklädesbranschen med sin ultramoderna design, innovativa elastiska material och sofistikerade franska spets.</p>
+          </div>
+          <div class="brand-detail-tags">
+            <span class="brand-detail-tag">A-H Kupa</span>
+            <span class="brand-detail-tag">Fransk Couture</span>
+            <span class="brand-detail-tag">Modern Minimalism</span>
+          </div>
+        </div>
+
+        <!-- Brand 4: Calvin Klein -->
+        <div class="brand-detail-card reveal reveal-delay-1">
+          <div>
+            <div class="brand-detail-header">
+              <h2 class="brand-detail-name">Calvin Klein</h2>
+              <span class="brand-detail-origin" title="USA" aria-label="USA">🇺🇸</span>
+            </div>
+            <p class="brand-detail-desc">Den globala måttstocken för minimalistisk lyx och modern sportighet. Calvin Kleins underkläder är berömda för sina rena linjer, mjuka bomullskvaliteter och den ikoniska resåren med logotyp.</p>
+          </div>
+          <div class="brand-detail-tags">
+            <span class="brand-detail-tag">Dam & Herr</span>
+            <span class="brand-detail-tag">Minimalistisk Lyx</span>
+            <span class="brand-detail-tag">Sportig Elegans</span>
+          </div>
+        </div>
+
+        <!-- Brand 5: Swegmark -->
+        <div class="brand-detail-card reveal">
+          <div>
+            <div class="brand-detail-header">
+              <h2 class="brand-detail-name">Swegmark</h2>
+              <span class="brand-detail-origin" title="Sverige" aria-label="Sverige">🇸🇪</span>
+            </div>
+            <p class="brand-detail-desc">Svenskt hantverk från Borås med ett starkt fokus på ergonomi, funktionalitet och miljö. Swegmark tillverkar underbara, bekväma behåar i ekologisk bomull med fantastisk avlastning och brett stöd.</p>
+          </div>
+          <div class="brand-detail-tags">
+            <span class="brand-detail-tag">Ekologisk Bomull</span>
+            <span class="brand-detail-tag">Ergonomiskt Stöd</span>
+            <span class="brand-detail-tag">Svenskt Hantverk</span>
+          </div>
+        </div>
+
+        <!-- Brand 6: Anita -->
+        <div class="brand-detail-card reveal reveal-delay-1">
+          <div>
+            <div class="brand-detail-header">
+              <h2 class="brand-detail-name">Anita</h2>
+              <span class="brand-detail-origin" title="Tyskland" aria-label="Tyskland">🇩🇪</span>
+            </div>
+            <p class="brand-detail-desc">Tysk kvalitetsspecialist med fokus på fantastisk funktion. Anita utvecklar behåar för specifika behov: oslagbara sportbehåar med extremt hög dämpning, bekväma vardagsmodeller och medicinska protesbehåar.</p>
+          </div>
+          <div class="brand-detail-tags">
+            <span class="brand-detail-tag">Sportbehåar</span>
+            <span class="brand-detail-tag">Medicinskt Stöd</span>
+            <span class="brand-detail-tag">Exceptionell Funktion</span>
+          </div>
+        </div>
+
+        <!-- Brand 7: Rosa Faia -->
+        <div class="brand-detail-card reveal">
+          <div>
+            <div class="brand-detail-header">
+              <h2 class="brand-detail-name">Rosa Faia</h2>
+              <span class="brand-detail-origin" title="Tyskland" aria-label="Tyskland">🇩🇪</span>
+            </div>
+            <p class="brand-detail-desc">En del av tyska Anita-koncernen, skapad för att ge yngre, färgstark design till bh-utbudet. Rosa Faia erbjuder djupa kupor, vackra mönster och en passform som ger bysten en naturlig, fast silhuett.</p>
+          </div>
+          <div class="brand-detail-tags">
+            <span class="brand-detail-tag">Färgstarka Mönster</span>
+            <span class="brand-detail-tag">Naturlig Silhuett</span>
+            <span class="brand-detail-tag">Stor passform</span>
+          </div>
+        </div>
+
+        <!-- Brand 8: Aubade -->
+        <div class="brand-detail-card reveal reveal-delay-1">
+          <div>
+            <div class="brand-detail-header">
+              <h2 class="brand-detail-name">Aubade</h2>
+              <span class="brand-detail-origin" title="Frankrike" aria-label="Frankrike">🇫🇷</span>
+            </div>
+            <p class="brand-detail-desc">Sensualitetens och förförelsens absoluta mästare. Aubade skapar underkläder som konstverk med handritade broderier, djupa urringningar och en hantverkskänsla som andas klassisk fransk lyx.</p>
+          </div>
+          <div class="brand-detail-tags">
+            <span class="brand-detail-tag">Broderier</span>
+            <span class="brand-detail-tag">Förförelse</span>
+            <span class="brand-detail-tag">Fransk Lyx</span>
+          </div>
+        </div>
+
+        <!-- Brand 9: Björn Borg -->
+        <div class="brand-detail-card reveal">
+          <div>
+            <div class="brand-detail-header">
+              <h2 class="brand-detail-name">Björn Borg</h2>
+              <span class="brand-detail-origin" title="Sverige" aria-label="Sverige">🇸🇪</span>
+            </div>
+            <p class="brand-detail-desc">Skandinavisk design med fokus på sport, dynamisk livsstil och oslagbar kvalitet. Björn Borg är känt för sina slitstarka kalsonger och damtrosor som håller passformen och färgen tvätt efter tvätt.</p>
+          </div>
+          <div class="brand-detail-tags">
+            <span class="brand-detail-tag">Dam & Herr</span>
+            <span class="brand-detail-tag">Sportig Vardag</span>
+            <span class="brand-detail-tag">Hög Hållbarhet</span>
+          </div>
+        </div>
+
+        <!-- Brand 10: Fantasie -->
+        <div class="brand-detail-card reveal reveal-delay-1">
+          <div>
+            <div class="brand-detail-header">
+              <h2 class="brand-detail-name">Fantasie</h2>
+              <span class="brand-detail-origin" title="Storbritannien" aria-label="Storbritannien">🇬🇧</span>
+            </div>
+            <p class="brand-detail-desc">Brittisk expertis sedan decennier, skapad för kvinnor med fylligare figurer. Fantasie erbjuder eleganta vardagsunderkläder som lyfter, rundar och avlastar med enastående komfort upp till stora storlekar.</p>
+          </div>
+          <div class="brand-detail-tags">
+            <span class="brand-detail-tag">Fyllig Byst</span>
+            <span class="brand-detail-tag">Exceptionellt Lyft</span>
+            <span class="brand-detail-tag">Brittisk Komfort</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Alphabetical index to showcase our entire 30+ brands library -->
+      <div class="brand-alphabetical-index reveal">
+        <span class="uppercase-track" style="display: block; text-align: center; margin-bottom: 3rem;">A-Ö Register i Butik</span>
+        
+        <div class="alphabet-grid">
+          <!-- Letter A -->
+          <div class="alphabet-section">
+            <h3>A</h3>
+            <ul class="alphabet-list">
+              <li><strong>Anita</strong> – Sport & Protesbehåar</li>
+              <li><strong>Aubade</strong> – Fransk lyx & spets</li>
+            </ul>
+          </div>
+
+          <!-- Letter B -->
+          <div class="alphabet-section">
+            <h3>B</h3>
+            <ul class="alphabet-list">
+              <li><strong>Björn Borg</strong> – Sport & basunderkläder</li>
+            </ul>
+          </div>
+
+          <!-- Letter C -->
+          <div class="alphabet-section">
+            <h3>C</h3>
+            <ul class="alphabet-list">
+              <li><strong>Calvin Klein</strong> – Minimalistisk design</li>
+              <li><strong>Chantelle</strong> – Modern fransk elegans</li>
+            </ul>
+          </div>
+
+          <!-- Letter F/M -->
+          <div class="alphabet-section">
+            <h3>F & M</h3>
+            <ul class="alphabet-list">
+              <li><strong>Fantasie</strong> – Fylligare figurer</li>
+              <li><strong>Marie Jo</strong> – Belgisk perfektion</li>
+            </ul>
+          </div>
+
+          <!-- Letter P -->
+          <div class="alphabet-section">
+            <h3>P & R</h3>
+            <ul class="alphabet-list">
+              <li><strong>PrimaDonna</strong> – Kupor D till M</li>
+              <li><strong>Rosa Faia</strong> – Naturlig profil</li>
+            </ul>
+          </div>
+
+          <!-- Letter S -->
+          <div class="alphabet-section">
+            <h3>S</h3>
+            <ul class="alphabet-list">
+              <li><strong>Swegmark</strong> – Svenskt eko-stöd</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA section -->
+  <section class="visit-section section-padding" style="background-color: var(--color-bg-secondary);" id="brandsCTA">
+    <div class="container" style="text-align: center; max-width: 750px;">
+      <div class="reveal">
+        <span class="uppercase-track">Välkommen in</span>
+        <h2 style="margin-top: 0.5rem; margin-bottom: 1.5rem;">Vill du känna på kvaliteten?</h2>
+        <p style="margin-bottom: 2.5rem;">Varumärken och beskrivningar i all ära – de finaste underkläderna måste kännas och upplevas. Besök vår butik på Drottninggatan 41 för att upptäcka texturerna, spetsarna och passformen på riktigt.</p>
+        <div class="btn-group" style="justify-content: center;">
+          <a href="/butiken" class="btn btn-primary"><span>Besök butiken</span></a>
+          <a href="/kontakt" class="btn btn-secondary">Kontakta oss</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="mainFooter">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="logo-brand">Bodyline</span>
+          <span class="logo-location">Norrköping</span>
+          <p>Din personliga underklädesbutik i Norrköping. Vi sätter kvalitet, passform och exklusiv service i första rummet.</p>
+        </div>
+        <div class="footer-column">
+          <h4>Showroom</h4>
+          <ul class="footer-links">
+            <li><a href="/sortiment">Sortiment</a></li>
+            <li><a href="/varumarken">Varumärken</a></li>
+            <li><a href="/bh-utprovning">BH-Utprovning</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Om Butiken</h4>
+          <ul class="footer-links">
+            <li><a href="/om-bodyline">Om Oss</a></li>
+            <li><a href="/butiken">Fysiska Butiken</a></li>
+            <li><a href="/kontakt">Kontakt & Hitta hit</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Kontakt & Adress</h4>
+          <ul class="footer-info">
+            <li>Drottninggatan 41</li>
+            <li>602 32 Norrköping</li>
+            <li><a href="tel:0735904448">073-590 44 48</a></li>
+            <li><a href="mailto:info@bodyline.nu">info@bodyline.nu</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Bodyline Norrköping. Skapad av <a href="#" target="_blank" rel="noopener">GARF Webdesign</a>. Alla Rättigheter är förbehållna.</p>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/bodylinenkpg/" target="_blank" rel="noopener" aria-label="Följ oss på Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/Bodylinenkpg/" target="_blank" rel="noopener" aria-label="Följ oss på Facebook">
+            <svg viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Import -->
+  <script src="/js/main.js"></script>
+</body>
+</html>

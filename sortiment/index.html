@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vårt Sortiment | Bodyline Norrköping – Exklusivt Showroom</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Utforska vårt handplockade sortiment av damunderkläder, herrunderkläder, badkläder, nattplagg och specialstorlekar. Hitta din stil och perfekta storlek hos oss.">
+  <meta name="keywords" content="damunderkläder Norrköping, herrunderkläder Norrköping, badkläder Norrköping, nattplagg Norrköping, specialstorlekar underkläder, stora BH storlekar, Bodyline Norrköping">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.bodyline.nu/sortiment">
+  <meta property="og:title" content="Vårt Sortiment | Bodyline Norrköping">
+  <meta property="og:description" content="Ett digitalt showroom för vårt exklusiva utbud. Vi hjälper dig att hitta rätt passform i vår butik på Drottninggatan 41.">
+  <meta property="og:image" content="image-slot-damunderklader">
+
+  <!-- Style Import -->
+  <link rel="stylesheet" href="/css/style.css">
+  
+  <style>
+    /* Sortiment page specific stylings */
+    .sortiment-item {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+      margin-bottom: clamp(4rem, 10vw, 10rem);
+    }
+    .sortiment-item:nth-child(even) {
+      direction: rtl;
+    }
+    .sortiment-item:nth-child(even) .sortiment-text {
+      direction: ltr;
+    }
+    .sortiment-text h2 {
+      font-size: clamp(2rem, 3vw, 2.8rem);
+      margin-bottom: 1.5rem;
+    }
+    .sortiment-text p {
+      margin-bottom: 2rem;
+    }
+    .sortiment-features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    .sortiment-feature-point {
+      position: relative;
+      padding-left: 1.5rem;
+      font-size: 0.95rem;
+      color: var(--color-text-muted);
+    }
+    .sortiment-feature-point::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--color-accent);
+    }
+    @media (max-width: 1024px) {
+      .sortiment-item {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        margin-bottom: 6rem;
+      }
+      .sortiment-item:nth-child(even) {
+        direction: ltr;
+      }
+      .sortiment-image {
+        max-width: 600px;
+        margin: 0 auto;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="header" id="mainHeader">
+    <div class="container header-container">
+      <a href="/" class="logo-wrapper" id="logoLink">
+        <span class="logo-brand">Bodyline</span>
+        <span class="logo-location">Norrköping</span>
+      </a>
+      
+      <!-- Desktop Navigation Links -->
+      <nav class="nav-desktop" aria-label="Huvudmeny">
+        <a href="/" class="nav-link">Hem</a>
+        <a href="/om-bodyline" class="nav-link">Om Oss</a>
+        <a href="/butiken" class="nav-link">Butiken</a>
+        <a href="/sortiment" class="nav-link">Sortiment</a>
+        <a href="/varumarken" class="nav-link">Varumärken</a>
+        <a href="/bh-utprovning" class="nav-link">BH-Utprovning</a>
+        <a href="/kontakt" class="nav-link">Kontakt</a>
+      </nav>
+      
+      <!-- Hamburger Menu Trigger -->
+      <button class="burger-menu" aria-label="Meny" aria-expanded="false" id="burgerToggle">
+        <span class="burger-bar"></span>
+        <span class="burger-bar"></span>
+        <span class="burger-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay -->
+  <nav class="nav-mobile" aria-label="Mobilmeny" id="mobileMenu">
+    <a href="/" class="nav-link">Hem</a>
+    <a href="/om-bodyline" class="nav-link">Om Oss</a>
+    <a href="/butiken" class="nav-link">Butiken</a>
+    <a href="/sortiment" class="nav-link">Sortiment</a>
+    <a href="/varumarken" class="nav-link">Varumärken</a>
+    <a href="/bh-utprovning" class="nav-link">BH-Utprovning</a>
+    <a href="/kontakt" class="nav-link">Kontakt</a>
+    
+    <div class="nav-mobile-footer">
+      <p>Drottninggatan 41, Norrköping</p>
+      <p>Ring oss: <a href="tel:0735904448">073-590 44 48</a></p>
+      <div class="nav-mobile-socials">
+        <a href="https://www.instagram.com/bodylinenkpg/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+        <a href="https://www.facebook.com/Bodylinenkpg/" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Banner Header -->
+  <section class="hero" style="min-height: 50vh; padding-top: var(--header-height);" id="sortHero">
+    <div class="container">
+      <div style="max-width: 800px; margin: 0 auto; text-align: center;" class="reveal">
+        <span class="uppercase-track">Digitalt Showroom</span>
+        <h1 style="margin-bottom: 1.5rem;">Vårt Sortiment</h1>
+        <p class="text-lead">En presentation av våra handplockade kategorier. Eftersom vi fokuserar helt på det personliga mötet sker all försäljning exklusivt i vår fysiska butik.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sortiment Items -->
+  <section class="section-padding" style="background-color: var(--color-bg-primary);" id="sortimentContent">
+    <div class="container">
+      
+      <!-- Category 1: Damunderkläder -->
+      <div class="sortiment-item">
+        <div class="sortiment-text reveal">
+          <span class="uppercase-track">Kategori 01</span>
+          <h2>Damunderkläder</h2>
+          <p>Vi erbjuder ett enastående utbud av behåar, trosor, korsetter och shapewear. Oavsett om du letar efter en sömlös T-shirt-bh, en romantisk spetshistoria från Paris, eller funktionella amningsbehåar har vi modeller som förenar utsökt design med anatomisk perfektion.</p>
+          <div class="sortiment-features">
+            <div class="sortiment-feature-point">Storlekar från A till M-kupa</div>
+            <div class="sortiment-feature-point">Handplockad fransk & belgisk spets</div>
+            <div class="sortiment-feature-point">Formande shapewear</div>
+            <div class="sortiment-feature-point">Komfortabla T-shirtbehåar</div>
+          </div>
+        </div>
+        <div class="sortiment-image reveal reveal-delay-2">
+          <div class="image-placeholder ratio-portrait" id="damunderkladerPlaceholder">
+            <div class="image-placeholder-title">Kollektion: Damunderkläder</div>
+            <div class="image-placeholder-subtitle">image-slot-1 | 750 x 1000 px</div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Category 2: Herrunderkläder -->
+      <div class="sortiment-item">
+        <div class="sortiment-text reveal">
+          <span class="uppercase-track">Kategori 02</span>
+          <h2>Herrunderkläder</h2>
+          <p>För män som inte kompromissar med varken stil eller komfort. Vår herravdelning erbjuder ett välbalanserat sortiment av kalsonger i olika snitt (boxers, briefs, trunks) samt sköna undertröjor och strumpor, tillverkade i slitstarka naturmaterial.</p>
+          <div class="sortiment-features">
+            <div class="sortiment-feature-point">Premium ekologisk bomull</div>
+            <div class="sortiment-feature-point">Silkesmjuk bambufiber</div>
+            <div class="sortiment-feature-point">Breda, sköna elastiska resårer</div>
+            <div class="sortiment-feature-point">Funktionell mikrofiber</div>
+          </div>
+        </div>
+        <div class="sortiment-image reveal reveal-delay-2">
+          <div class="image-placeholder ratio-portrait" id="herrunderkladerPlaceholder">
+            <div class="image-placeholder-title">Kollektion: Herrunderkläder</div>
+            <div class="image-placeholder-subtitle">image-slot-2 | 750 x 1000 px</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category 3: Badkläder -->
+      <div class="sortiment-item">
+        <div class="sortiment-text reveal">
+          <span class="uppercase-track">Kategori 03</span>
+          <h2>Badkläder</h2>
+          <p>Oavsett om du förbereder dig för en solsemester på varmare breddgrader, en sommar vid Vättern eller regelbunden motionssimning i simhallen, har vi badkläderna som får dig att stråla. Vi erbjuder bikini med riktiga kupa-storlekar och baddräkter med inbyggt stöd.</p>
+          <div class="sortiment-features">
+            <div class="sortiment-feature-point">Formande och slimmande silhuetter</div>
+            <div class="sortiment-feature-point">Bikiniöverdelar med kupa & bygel</div>
+            <div class="sortiment-feature-point">Klorresistenta, elastiska tyger</div>
+            <div class="sortiment-feature-point">Matchande strandtunikor & kaftaner</div>
+          </div>
+        </div>
+        <div class="sortiment-image reveal reveal-delay-2">
+          <div class="image-placeholder ratio-portrait" id="badkladerPlaceholder">
+            <div class="image-placeholder-title">Kollektion: Badkläder</div>
+            <div class="image-placeholder-subtitle">image-slot-3 | 750 x 1000 px</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category 4: Nattplagg -->
+      <div class="sortiment-item">
+        <div class="sortiment-text reveal">
+          <span class="uppercase-track">Kategori 04</span>
+          <h2>Nattplagg & Loungewear</h2>
+          <p>Gör dina hemmakvällar och morgnar lite lyxigare. Vårt sortiment av nattplagg och hemmakläder är tillverkat i de allra mjukaste materialen som faller vackert mot kroppen. Upptäck klassiska pyjamaser, svala nattlinnen och svepande morgonrockar.</p>
+          <div class="sortiment-features">
+            <div class="sortiment-feature-point">Exklusiv mullbärssilke och siden</div>
+            <div class="sortiment-feature-point">Andningsaktiv och sval modal</div>
+            <div class="sortiment-feature-point">Klassiska pyjamasset med knappar</div>
+            <div class="sortiment-feature-point">Sköna, mjuka morgonrockar</div>
+          </div>
+        </div>
+        <div class="sortiment-image reveal reveal-delay-2">
+          <div class="image-placeholder ratio-portrait" id="nattplaggPlaceholder">
+            <div class="image-placeholder-title">Kollektion: Nattplagg</div>
+            <div class="image-placeholder-subtitle">image-slot-4 | 750 x 1000 px</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category 5: Specialstorlekar -->
+      <div class="sortiment-item">
+        <div class="sortiment-text reveal">
+          <span class="uppercase-track">Kategori 05</span>
+          <h2>Specialstorlekar & Stora storlekar</h2>
+          <p>Många har svårt att hitta rätt storlek i de traditionella klädkedjornas standardutbud. Vi har valt att specialisera oss på att erbjuda storlekar som är svåra att få tag på. Här hittar du allt från mycket små omkretser med stora kupor, till rejäla storlekar med fantastisk bärighet.</p>
+          <div class="sortiment-features">
+            <div class="sortiment-feature-point">BH-omkretser från 65 till 115</div>
+            <div class="sortiment-feature-point">Kupor upp till M-kupa</div>
+            <div class="sortiment-feature-point">Specialdesignade axelband för avlastning</div>
+            <div class="sortiment-feature-point">Proffsig och personlig mätning</div>
+          </div>
+        </div>
+        <div class="sortiment-image reveal reveal-delay-2">
+          <div class="image-placeholder ratio-portrait" id="specialstorlekarPlaceholder">
+            <div class="image-placeholder-title">Kollektion: Specialstorlekar</div>
+            <div class="image-placeholder-subtitle">image-slot-5 | 750 x 1000 px</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Fitting service CTA section -->
+  <section class="props-section section-padding" style="background-color: var(--color-bg-secondary);" id="sortimentCTA">
+    <div class="container" style="text-align: center; max-width: 800px;">
+      <div class="reveal">
+        <span class="uppercase-track">Prova i Butik</span>
+        <h2 style="margin-top: 0.5rem; margin-bottom: 1.5rem;">Hitta din perfekta storlek</h2>
+        <p style="margin-bottom: 2.5rem;">Det sägs att upp till 80% av alla kvinnor bär fel BH-storlek utan att veta om det. Låt oss göra skillnad. Välkommen in på en helt förutsättningslös BH-utprovning där vi mäter och tar fram modeller som passar just din kropp.</p>
+        <div class="btn-group" style="justify-content: center;">
+          <a href="/bh-utprovning" class="btn btn-primary"><span>Läs om BH-utprovning</span></a>
+          <a href="/kontakt" class="btn btn-secondary">Kontakta oss</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="mainFooter">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="logo-brand">Bodyline</span>
+          <span class="logo-location">Norrköping</span>
+          <p>Din personliga underklädesbutik i Norrköping. Vi sätter kvalitet, passform och exklusiv service i första rummet.</p>
+        </div>
+        <div class="footer-column">
+          <h4>Showroom</h4>
+          <ul class="footer-links">
+            <li><a href="/sortiment">Sortiment</a></li>
+            <li><a href="/varumarken">Varumärken</a></li>
+            <li><a href="/bh-utprovning">BH-Utprovning</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Om Butiken</h4>
+          <ul class="footer-links">
+            <li><a href="/om-bodyline">Om Oss</a></li>
+            <li><a href="/butiken">Fysiska Butiken</a></li>
+            <li><a href="/kontakt">Kontakt & Hitta hit</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Kontakt & Adress</h4>
+          <ul class="footer-info">
+            <li>Drottninggatan 41</li>
+            <li>602 32 Norrköping</li>
+            <li><a href="tel:0735904448">073-590 44 48</a></li>
+            <li><a href="mailto:info@bodyline.nu">info@bodyline.nu</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Bodyline Norrköping. Skapad av <a href="#" target="_blank" rel="noopener">GARF Webdesign</a>. Alla Rättigheter är förbehållna.</p>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/bodylinenkpg/" target="_blank" rel="noopener" aria-label="Följ oss på Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/Bodylinenkpg/" target="_blank" rel="noopener" aria-label="Följ oss på Facebook">
+            <svg viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Import -->
+  <script src="/js/main.js"></script>
+</body>
+</html>
